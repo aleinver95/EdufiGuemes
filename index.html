@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#235E8C">
+<meta name="description" content="Plataforma educativa interactiva sobre Martín Miguel de Güemes para Nivel Primario. Juegos, actividades y propuestas accesibles. 17 de Junio.">
+<title>¡Con valentía como Güemes! · Plataforma Interactiva 17 de Junio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;0,900;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<a href="#main" class="skip-link">Saltar al contenido</a>
+
+<!-- ====================== BARRA ACCESIBILIDAD ====================== -->
+<header class="barra-acc" role="banner">
+  <div class="marca" onclick="ir('inicio')" role="button" tabindex="0" aria-label="Ir al inicio">
+    <svg class="escarapela" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="9" fill="#F4B73E" stroke="#fff" stroke-width="2"/><g fill="#3E8FD0"><path d="M20 2l3 9h-6z"/><path d="M38 20l-9 3v-6z"/><path d="M20 38l-3-9h6z"/><path d="M2 20l9-3v6z"/><path d="M33 7l-5 8-3-4z"/><path d="M33 33l-8-5 4-3z"/><path d="M7 33l5-8 3 4z"/><path d="M7 7l8 5-4 3z"/></g></svg>
+    <span class="txt">¡Con valentía como Güemes!</span>
+  </div>
+  <button class="btn-acc" id="b-leer" onclick="toggleLectura()" aria-pressed="false" title="Leer en voz alta al tocar"><span class="ic">🔊</span><span class="lbl">Leer en voz alta</span></button>
+  <button class="btn-acc" id="b-texto" onclick="toggleClase('texto-grande','b-texto')" aria-pressed="false" title="Agrandar el texto"><span class="ic">🔠</span><span class="lbl">Texto grande</span></button>
+  <button class="btn-acc" id="b-contraste" onclick="toggleClase('contraste','b-contraste')" aria-pressed="false" title="Alto contraste"><span class="ic">◐</span><span class="lbl">Alto contraste</span></button>
+  <button class="btn-acc" id="b-noche" onclick="toggleClase('nocturno','b-noche')" aria-pressed="false" title="Modo nocturno"><span class="ic">🌙</span><span class="lbl">Nocturno</span></button>
+  <button class="btn-acc" id="b-full" onclick="toggleFullscreen()" aria-pressed="false" title="Pantalla completa"><span class="ic">⛶</span><span class="lbl">Pantalla completa</span></button>
+  <button class="btn-acc" id="b-calmo" onclick="toggleClase('calmo','b-calmo')" aria-pressed="false" title="Reducir movimiento"><span class="ic">🐢</span><span class="lbl">Modo calmo</span></button>
+  <button class="btn-acc" id="b-musica" onclick="toggleMusica()" aria-pressed="false" title="Música ambiente"><span class="ic">🎵</span><span class="lbl">Música</span></button>
+  <button class="btn-acc" id="b-letra" onclick="toggleLetra()" aria-pressed="false" title="Tipo de letra: normal, MAYÚSCULA o minúscula"><span class="ic" id="b-letra-ic">Aa</span><span class="lbl" id="b-letra-lbl">Letra</span></button>
+</header>
+
+<main id="main">
+<!-- las vistas se inyectan acá -->
+<div id="vista-inicio" class="vista activa"></div>
+<div id="vista-historia" class="vista"></div>
+<div id="vista-menu" class="vista"></div>
+<div id="vista-juego" class="vista"></div>
+</main>
+
+<footer class="pie">
+  <div class="pie-marca">
+    <span>Creado por <strong>Cabrisa, Cerruti, Gaona, López y Rojo</strong> para abordar la vida de Martín Miguel de Güemes</span>
+  </div>
+  <div>🇦🇷 Plataforma educativa interactiva · <strong>17 de Junio – Martín Miguel de Güemes</strong></div>
+  <div class="mini">Material complementario para docentes de Nivel Primario. Pensado para acompañar el cuadernillo digital, no reemplazarlo.</div>
+</footer>
+
+<div id="confeti" aria-hidden="true"></div>
+
+<script src="app.js"></script>
+<script src="games.js"></script>
+</body>
+</html>
